@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 534" width="800" height="534">
+  <rect width="800" height="534" fill="#0b2a4a"/>
+  <rect y="400" width="800" height="134" fill="#0f3a66"/>
+  <polygon points="150,330 205,200 175,200 215,110 270,110 240,170 290,170" fill="#ffc72c"/>
+  <g fill="#38bdf8">
+    <rect x="360" y="260" width="40" height="70"/>
+    <rect x="420" y="220" width="40" height="110"/>
+    <rect x="480" y="280" width="40" height="50"/>
+    <rect x="540" y="180" width="40" height="150"/>
+    <rect x="600" y="240" width="40" height="90"/>
+  </g>
+  <polyline points="340,250 400,230 460,200 520,250 580,160 640,210" fill="none" stroke="#ffc72c" stroke-width="5"/>
+  <text x="400" y="440" font-family="Arial, Helvetica, sans-serif" font-size="96" font-weight="bold" fill="#fff" text-anchor="middle">ENMAX</text>
+  <text x="400" y="485" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#bcd7f2" text-anchor="middle">Alberta · AESO pool + RoLR</text>
+</svg>

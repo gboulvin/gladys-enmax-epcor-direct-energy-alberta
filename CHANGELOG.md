@@ -13,5 +13,17 @@ the notes of the version's GitHub Release.
 ### Added
 
 - First version of the ENMAX integration, created from the Gladys JavaScript template.
+- AESO pool price reading, a price device (pool, floating offer, RoLR, cheaper option) and the half-hourly `spot-ab` price calendar.
+- Energy contract templates for a floating offer (pool + margin) and the RoLR flat rate.
+- Scene triggers `price_spike` and `rolr_crossover`, scene action `refresh_prices`, dashboard widget `price_status`.
+- Documentation and manifest texts in English, French, German and Spanish; cover image.
+
+### Changed
+
+- Checked the SDK: `@gladysassistant/integration-sdk` is already at its latest version (0.16.1).
+
+### Removed
+
+- The template's demonstration devices, weather provider and example scenes/widgets.
 
 [Unreleased]: https://github.com/gboulvin/gladys-enmax-epcor-direct-energy-alberta/commits/main
